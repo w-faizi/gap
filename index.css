@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans;
+    margin: 0;
+    padding: 0;
+  }
+
+  ::selection {
+    @apply bg-stone-900 text-stone-50;
+  }
+
+  input, textarea {
+    outline: none;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .gap-logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: 0.4em;
+    font-weight: 500;
+  }
+
+  .question-text {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 400;
+  }
+
+  .btn-primary {
+    @apply bg-stone-900 text-stone-50 px-8 py-3 text-sm font-mono tracking-widest uppercase transition-all duration-200 hover:bg-stone-700 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply border border-stone-300 text-stone-700 px-8 py-3 text-sm font-mono tracking-widest uppercase transition-all duration-200 hover:border-stone-900 hover:text-stone-900 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply text-stone-500 px-4 py-2 text-sm font-mono tracking-wider uppercase transition-all duration-200 hover:text-stone-900 active:scale-95;
+  }
+
+  .input-base {
+    @apply w-full bg-transparent border-b border-stone-300 py-3 text-stone-900 font-sans text-base placeholder:text-stone-400 focus:border-stone-900 transition-colors duration-200;
+  }
+
+  .card {
+    @apply bg-white border border-stone-200 p-6 transition-all duration-200 hover:border-stone-400;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #a8a29e;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #78716c;
+}
